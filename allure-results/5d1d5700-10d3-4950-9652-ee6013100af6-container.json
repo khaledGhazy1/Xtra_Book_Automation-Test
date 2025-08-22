@@ -1,0 +1,1 @@
+{"uuid":"5d1d5700-10d3-4950-9652-ee6013100af6","name":"Test.E2ETest","children":["381fc98d-ae8b-4065-a9a4-89f83e9ce680"],"befores":[{"name":"setup","status":"passed","stage":"finished","description":"","steps":[],"attachments":[],"parameters":[],"start":1755124458110,"stop":1755124466773}],"afters":[],"start":1755124458044,"stop":1755124470360}

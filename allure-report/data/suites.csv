@@ -1,0 +1,2 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"Test full user flow:login -> add to cart->order owerview->finish order","17971","User can log in ,add product to cart , checkout and complete order","Default Suite","Sun Aug 17 23:27:54 EEST 2025","passed","Sun Aug 17 23:28:12 EEST 2025","Test.E2ETest","E2E_XTRA_BOOK_project","Test.E2ETest","flowPurchaseTest"
